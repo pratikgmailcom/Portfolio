@@ -1,0 +1,200 @@
+*{
+ margin: 0%;
+ padding: 0%;
+ font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;   
+}
+nav{
+    width: 90%;
+    margin: auto;
+    background: rgba(120, 119, 119, 0.386);
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    border-radius: 0 0 10px 10px;
+    position: sticky;
+    top: 0;
+}
+nav .menu{
+    padding: 10px;
+}
+nav .menu:hover{
+    background: rgba(2, 2, 2,);
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+.head{
+    width: 50%;
+    margin: auto;
+    text-align: center;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+/* home.css */
+.home{
+    background: black;
+    height: 100vh;
+    font-size: 20px;
+    color: white;
+}
+.home section{
+    width: 90%;
+    height: 60%;
+    margin: auto;
+    display: flex;
+    padding: 20px;
+    box-sizing: border-box;
+}
+.home section article{
+    width: 150px;
+    text-align: justify;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-direction: column;
+}
+.home section aside{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+}
+.home section aside img{
+    width: 50%;
+    height: 70%;
+    border-radius: 50%;
+}
+.home section article h1{
+    font-size: 50px;
+}
+.home section article .stbtn{
+    width: 30%;
+    background: rgba(2, 255, 2, 0.565);
+    padding: 10px 50px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 15px;
+    border-radius: 5px;
+}
+.home main{
+    width: 90%;
+    margin:auto;
+    padding: 20px;
+    box-sizing: border-box;
+}
+.home main .company{
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+.home main .company div{
+    background: rgba(220, 219, 219, 0.177);
+    padding: 10px 20px;
+    border: 1px solid white;
+    border-radius: 5px;
+}
+.home main .company div:hover{
+    background: rgba(0, 0, 0, 0.7229);
+}
+
+/* case-study css */
+.case-studies{
+    font-size: 20px;
+}
+.case-studies nav{
+    color: white;
+    border-block-start: black;
+}
+.case-studies nav .menu:hover{
+    background: rgba(113, 112, 112);
+}
+.case-studies .works h1,.case-studies .works p{
+    width: 60%;
+}
+.case-studies .works{
+    width: 1000px;
+    margin: 100px auto;
+    display: flex;
+    justify-content: space-between;
+}
+.case-studies .work div{
+    width: 48%;
+}
+.case-studies .work .box1{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    text-align: justify;
+}
+.case-studies .work div img{
+    width: 100px;
+    border-radius: 2px solid green;
+    border-radius: 10px; 
+}
+.case-studies .work .box1 h6{
+    padding: 5px 10px;
+    background: rgba(255, 174, 0, 0.348);
+    width: 10px;
+    text-align: center;
+    align-content: center;
+    border-radius: 20px;
+    color: rgba(207, 136,5);
+}
+.case-studies .work .box1 h6:hover{
+    background: rgba(255, 174, 0, 0.775);
+}
+.case-studies .work .box1 div{
+    width: 40%;
+    background:orangered;
+    color: white;
+    text-align: center;
+    align-content: center;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+.case-studies .work2{
+    flex-direction: row-reverse;
+}
+.case-studies .work2 .box1 h6{
+    background: rgba(255, 0, 0, 0.459);
+    columns: blue;
+}
+.case-studies .work2 .box1 h6:hover{
+    background: rgba(0, 247, 255, 0.695);
+}
+.case-studies .work2 .box1 div{
+    background: rgba(0, 0, 255,);
+    color: rgba(254, 254, 254,);
+}
+.case-studies .work3 .box1 h6{
+    background:rgba(0, 255, 17, 0.459);
+    color: rgba(21, 85, 1);
+}
+.case-studies .work3 .box1 h6:hover{
+    background: rgba(0, 255, 17, 0.763);
+}
+.case-studies .work3 .box1 div{
+    background: rgba(21, 85, 1);
+    color: rgba(254, 254, 254);
+}
+
+/* testmails css */
+.testmonial{
+    font-size: 20px;
+    background: yellow;
+    color: white;
+}
+.testmonial .test{
+    width:80%;
+    margin: 50px auto;
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+
